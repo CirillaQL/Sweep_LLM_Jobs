@@ -1,0 +1,21 @@
+start=2026-12-03T21:43:36+01:00 host=ganymede
+--- before
+JOBID NAME STATE NODELIST(REASON)
+312498 20261203-123629-luqia-r1-l1-static-clock-selection-4groups-slo600-100 PENDING (Resources)
+312499 20261203-123629-luqia-r1-l3-static-pack-replay-uranus-europa-4groups-slo600-100 PENDING (Resources)
+314021 20261203-214325-luqia-cancel-r1-l1-l3-ganymede RUNNING ganymede
+scancel 312498 rc=0
+scancel 312499 rc=0
+--- after
+JOBID NAME STATE NODELIST(REASON)
+314021 20261203-214325-luqia-cancel-r1-l1-l3-ganymede RUNNING ganymede
+312498 JobState=CANCELLED
+312499 JobState=CANCELLED
+--- partitions
+PARTITION TIMELIMIT NODES AVAIL
+short* 30:00 6 up
+long 1-00:00:00 6 up
+debug 3-00:00:00 4 up
+   DefaultTime=NONE DisableRootJobs=NO ExclusiveUser=NO GraceTime=0 Hidden=NO
+   MaxNodes=UNLIMITED MaxTime=1-00:00:00 MinNodes=0 LLN=NO MaxCPUsPerNode=UNLIMITED MaxCPUsPerSocket=UNLIMITED
+end=2026-12-03T21:43:41+01:00
