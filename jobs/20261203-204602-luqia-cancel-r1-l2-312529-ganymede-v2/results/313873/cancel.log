@@ -1,0 +1,27 @@
+start=2026-12-03T20:46:16+01:00 host=ganymede user=chjing
+squeue: /usr/bin/squeue
+scontrol: /usr/bin/scontrol
+sacct: /usr/bin/sacct
+scancel: /usr/bin/scancel
+--- before
+JOBID NAME STATE NODELIST(REASON)
+312498 20261203-123629-luqia-r1-l1-static-clock-selection-4groups-slo600-100 PENDING (Resources)
+312499 20261203-123629-luqia-r1-l3-static-pack-replay-uranus-europa-4groups-slo600-100 PENDING (Resources)
+312529 20261203-123629-luqia-r1-l2-static-pack-poisson-x3-4groups-slo600-100 PENDING (ReqNodeNotAvail, UnavailableNodes:neptune)
+313873 20261203-204602-luqia-cancel-r1-l2-312529-ganymede-v2 RUNNING ganymede
+names: squeue='20261203-123629-luqia-r1-l2-static-pack-poisson-x3-4groups-slo600-100' scontrol='20261203-123629-luqia-r1-l2-static-pack-poisson-x3-4groups-slo600-100' sacct='sacct:error:slurm_persist_conn_open_without_init:failedtoopenpersistentconnectiontohost:localhost:6819:Connectionrefused
+sacct:error:SendingPersistInitmsg:Connectionrefused
+sacct:error:Problemtalkingtothedatabase:Connectionrefused' state='sacct:error:slurm_persist_conn_open_without_init:failedtoopenpersistentconnectiontohost:localhost:6819:Connectionrefused
+sacct:error:SendingPersistInitmsg:Connectionrefused
+sacct:error:Problemtalkingtothedatabase:Connectionrefused'
+no name match: not cancelling
+--- after
+JOBID NAME STATE NODELIST(REASON)
+312498 20261203-123629-luqia-r1-l1-static-clock-selection-4groups-slo600-100 PENDING (Resources)
+312499 20261203-123629-luqia-r1-l3-static-pack-replay-uranus-europa-4groups-slo600-100 PENDING (Resources)
+312529 20261203-123629-luqia-r1-l2-static-pack-poisson-x3-4groups-slo600-100 PENDING (ReqNodeNotAvail, UnavailableNodes:neptune)
+313873 20261203-204602-luqia-cancel-r1-l2-312529-ganymede-v2 RUNNING ganymede
+sacct: error: slurm_persist_conn_open_without_init: failed to open persistent connection to host:localhost:6819: Connection refused
+sacct: error: Sending PersistInit msg: Connection refused
+sacct: error: Problem talking to the database: Connection refused
+end=2026-12-03T20:46:16+01:00
