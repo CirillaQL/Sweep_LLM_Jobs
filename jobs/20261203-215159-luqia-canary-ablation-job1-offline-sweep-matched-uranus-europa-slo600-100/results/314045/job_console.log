@@ -1135,3 +1135,56 @@ bench: burstgpt_r4_6rps: 1080 prompts at 6 req/s
 bench: burstgpt_r4_6rps: exit 0, 299 s of load
 bench: burstgpt_r5_8rps: 1440 prompts at 8 req/s
 bench: burstgpt_r5_8rps: exit 0, 296 s of load
+bench: sharegpt_r0_0.5rps: exit=0 ok=90/90 goodput=1.0 ttft_p95=348.66282501025125 energy_j=90135.7470218122 J/tok=5.333476155136816 modes={}
+bench: sharegpt_r1_1rps: exit=0 ok=180/180 goodput=1.0 ttft_p95=355.57387900189497 energy_j=95969.93983403682 J/tok=2.86195508406754 modes={}
+bench: sharegpt_r2_2rps: exit=0 ok=360/360 goodput=0.9944444444444445 ttft_p95=364.3506829976104 energy_j=99252.56250424431 J/tok=1.4527599898162225 modes={}
+bench: sharegpt_r3_4rps: exit=0 ok=720/720 goodput=0.9930555555555556 ttft_p95=380.87834100588225 energy_j=103644.11247057938 J/tok=0.7456518257138907 modes={}
+bench: sharegpt_r4_6rps: exit=0 ok=1080/1080 goodput=0.9842592592592593 ttft_p95=416.1097339965636 energy_j=108170.65127094889 J/tok=0.5185180896433569 modes={}
+bench: sharegpt_r5_8rps: exit=0 ok=1440/1440 goodput=0.9763888888888889 ttft_p95=440.48233999637887 energy_j=111709.46370705127 J/tok=0.40482657244604436 modes={}
+bench: burstgpt_r0_0.5rps: exit=0 ok=90/90 goodput=1.0 ttft_p95=356.36133200023323 energy_j=108723.90177267313 J/tok=10.819375238598182 modes={}
+bench: burstgpt_r1_1rps: exit=0 ok=180/180 goodput=1.0 ttft_p95=426.1752559978049 energy_j=134768.007165483 J/tok=4.831779978685035 modes={}
+bench: burstgpt_r2_2rps: exit=0 ok=360/360 goodput=0.9944444444444445 ttft_p95=460.7344620017102 energy_j=156541.24620601558 J/tok=3.1359679114951637 modes={}
+bench: burstgpt_r3_4rps: exit=0 ok=720/720 goodput=0.9875 ttft_p95=495.7844940072391 energy_j=142300.55224346922 J/tok=1.5531773130406272 modes={}
+bench: burstgpt_r4_6rps: exit=0 ok=1080/1080 goodput=0.9064814814814814 ttft_p95=2156.0246500012 energy_j=159086.56875578736 J/tok=1.2226424583704463 modes={}
+bench: burstgpt_r5_8rps: exit=0 ok=1440/1440 goodput=0.5680555555555555 ttft_p95=23077.84082100261 energy_j=165911.9068092599 J/tok=0.9798892421272518 modes={}
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [338908]
+srun: forcing job termination
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-europa: error: *** STEP 314045.77 ON europa CANCELLED AT 2026-12-04T11:48:22 ***
+slurmstepd-uranus: error: *** STEP 314045.76 ON uranus CANCELLED AT 2026-12-04T11:48:22 ***
+srun: error: europa: task 0: Killed
+srun: error: uranus: task 0: Killed
+CanaTune controller: reset http://10.1.0.5:9345 GPU 0: ok
+CanaTune controller: reset http://10.1.0.5:9345 GPU 1: ok
+CanaTune controller: reset http://10.1.0.5:9345 GPU 2: ok
+CanaTune controller: reset http://10.1.0.5:9345 GPU 3: ok
+CanaTune controller: reset http://10.1.0.2:9345 GPU 0: ok
+CanaTune controller: reset http://10.1.0.2:9345 GPU 1: ok
+CanaTune controller: reset http://10.1.0.2:9345 GPU 2: ok
+CanaTune controller: reset http://10.1.0.2:9345 GPU 3: ok
+srun: forcing job termination
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-europa: error: *** STEP 314045.74 ON europa CANCELLED AT 2026-12-04T11:48:24 ***
+slurmstepd-uranus: error: *** STEP 314045.75 ON uranus CANCELLED AT 2026-12-04T11:48:24 ***
+srun: error: europa: task 0: Killed
+srun: error: uranus: task 0: Killed
+bench: {"mode": "baseline", "ready_s": 315.4, "clocks_at_start": [{"agent": "http://10.1.0.2:9345", "index": 0, "sm_mhz": 2040}, {"agent": "http://10.1.0.2:9345", "index": 1, "sm_mhz": 2040}, {"agent": "http://10.1.0.2:9345", "index": 2, "sm_mhz": 2040}, {"agent": "http://10.1.0.2:9345", "index": 3, "sm_mhz": 2040}, {"agent": "http://10.1.0.5:9345", "index": 0, "sm_mhz": 2520}, {"agent": "http://10.1.0.5:9345", "index": 1, "sm_mhz": 2520}, {"agent": "http://10.1.0.5:9345", "index": 2, "sm_mhz": 2520}, {"agent": "http://10.1.0.5:9345", "index": 3, "sm_mhz": 2520}], "locked_clocks": {"prefill_mhz": 1800, "decode_mhz": 1170}, "clocks_after_lock": [{"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 0, "target_mhz": 1800, "sm_mhz": 1800}, {"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 1, "target_mhz": 1800, "sm_mhz": 1800}, {"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 2, "target_mhz": 1800, "sm_mhz": 1800}, {"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 3, "target_mhz": 1800, "sm_mhz": 1800}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 0, "target_mhz": 1170, "sm_mhz": 1170}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 1, "target_mhz": 1170, "sm_mhz": 1170}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 2, "target_mhz": 1170, "sm_mhz": 1170}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 3, "target_mhz": 1170, "sm_mhz": 1170}], "status": "done", "controller_exit": 143}
+RESULT_srr_r1=ok
+--- preflight and clock reset before pkmodel_r1
+[uranus] loaded=595.112.07 disk=595.112.07 nvml=ok
+[europa] loaded=595.112.07 disk=595.112.07 nvml=ok
+[uranus] reset 0 ok
+[uranus] 0, GPU-6755bd3b-01b2-2c3d-ffd4-0bd39bfa5cbf, 210 MHz, 0x0000000000000001
+[uranus] reset 1 ok
+[uranus] 1, GPU-f86d44b5-2a98-9fec-5dfa-846305de5c6e, 210 MHz, 0x0000000000000001
+[uranus] reset 2 ok
+[uranus] 2, GPU-486e3468-ebed-0ab2-d394-075b52e54509, 210 MHz, 0x0000000000000001
+[uranus] reset 3 ok
+[uranus] 3, GPU-cf1b5b7d-8763-6525-9981-6475b78f93ef, 210 MHz, 0x0000000000000001
