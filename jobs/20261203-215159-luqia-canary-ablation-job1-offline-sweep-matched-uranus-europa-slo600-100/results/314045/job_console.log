@@ -655,3 +655,17 @@ CanaTune controller: reset http://10.1.0.5:9345 GPU 3: ok
 CanaTune controller: reset http://10.1.0.2:9345 GPU 0: ok
 CanaTune controller: reset http://10.1.0.2:9345 GPU 1: ok
 CanaTune controller: reset http://10.1.0.2:9345 GPU 2: ok
+CanaTune controller: reset http://10.1.0.2:9345 GPU 3: ok
+srun: forcing job termination
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-europa: error: *** STEP 314045.42 ON europa CANCELLED AT 2026-12-04T07:31:05 ***
+slurmstepd-uranus: error: *** STEP 314045.43 ON uranus CANCELLED AT 2026-12-04T07:31:05 ***
+srun: error: europa: task 0: Killed
+srun: error: uranus: task 0: Killed
+bench: {"mode": "baseline", "ready_s": 345.5, "clocks_at_start": [{"agent": "http://10.1.0.2:9345", "index": 0, "sm_mhz": 2040}, {"agent": "http://10.1.0.2:9345", "index": 1, "sm_mhz": 2040}, {"agent": "http://10.1.0.2:9345", "index": 2, "sm_mhz": 2040}, {"agent": "http://10.1.0.2:9345", "index": 3, "sm_mhz": 2040}, {"agent": "http://10.1.0.5:9345", "index": 0, "sm_mhz": 2520}, {"agent": "http://10.1.0.5:9345", "index": 1, "sm_mhz": 2520}, {"agent": "http://10.1.0.5:9345", "index": 2, "sm_mhz": 2520}, {"agent": "http://10.1.0.5:9345", "index": 3, "sm_mhz": 2520}], "locked_clocks": {"prefill_mhz": 1260, "decode_mhz": 1020}, "clocks_after_lock": [{"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 0, "target_mhz": 1260, "sm_mhz": 1260}, {"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 1, "target_mhz": 1260, "sm_mhz": 1260}, {"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 2, "target_mhz": 1260, "sm_mhz": 1260}, {"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 3, "target_mhz": 1260, "sm_mhz": 1260}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 0, "target_mhz": 1020, "sm_mhz": 1020}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 1, "target_mhz": 1020, "sm_mhz": 1020}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 2, "target_mhz": 1020, "sm_mhz": 1020}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 3, "target_mhz": 1020, "sm_mhz": 1020}], "status": "done", "controller_exit": 143}
+RESULT_s1260_1020=ok
+--- preflight and clock reset before s1440_1170
+[uranus] loaded=595.112.07 disk=595.112.07 nvml=ok
+[europa] loaded=595.112.07 disk=595.112.07 nvml=ok
