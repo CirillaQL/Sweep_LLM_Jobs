@@ -1805,3 +1805,19 @@ CanaTune controller: reset http://10.1.0.5:9345 GPU 1: ok
 CanaTune controller: reset http://10.1.0.5:9345 GPU 2: ok
 CanaTune controller: reset http://10.1.0.5:9345 GPU 3: ok
 CanaTune controller: reset http://10.1.0.2:9345 GPU 0: ok
+CanaTune controller: reset http://10.1.0.2:9345 GPU 1: ok
+CanaTune controller: reset http://10.1.0.2:9345 GPU 2: ok
+CanaTune controller: reset http://10.1.0.2:9345 GPU 3: ok
+srun: forcing job termination
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-europa: error: *** STEP 314045.115 ON europa CANCELLED AT 2026-12-04T17:15:42 ***
+slurmstepd-uranus: error: *** STEP 314045.114 ON uranus CANCELLED AT 2026-12-04T17:15:42 ***
+srun: error: europa: task 0: Killed
+srun: error: uranus: task 0: Killed
+bench: {"mode": "baseline", "ready_s": 345.5, "clocks_at_start": [{"agent": "http://10.1.0.2:9345", "index": 0, "sm_mhz": 2040}, {"agent": "http://10.1.0.2:9345", "index": 1, "sm_mhz": 2040}, {"agent": "http://10.1.0.2:9345", "index": 2, "sm_mhz": 2040}, {"agent": "http://10.1.0.2:9345", "index": 3, "sm_mhz": 2040}, {"agent": "http://10.1.0.5:9345", "index": 0, "sm_mhz": 2520}, {"agent": "http://10.1.0.5:9345", "index": 1, "sm_mhz": 2520}, {"agent": "http://10.1.0.5:9345", "index": 2, "sm_mhz": 2520}, {"agent": "http://10.1.0.5:9345", "index": 3, "sm_mhz": 2520}], "locked_clocks": {"prefill_mhz": 1800, "decode_mhz": 1170}, "clocks_after_lock": [{"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 0, "target_mhz": 1800, "sm_mhz": 1800}, {"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 1, "target_mhz": 1800, "sm_mhz": 1800}, {"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 2, "target_mhz": 1800, "sm_mhz": 1800}, {"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 3, "target_mhz": 1800, "sm_mhz": 1800}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 0, "target_mhz": 1170, "sm_mhz": 1170}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 1, "target_mhz": 1170, "sm_mhz": 1170}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 2, "target_mhz": 1170, "sm_mhz": 1170}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 3, "target_mhz": 1170, "sm_mhz": 1170}], "status": "done", "controller_exit": 143}
+RESULT_pkl1_r2=ok
+--- preflight and clock reset before pkmodel_r2
+[uranus] loaded=595.112.07 disk=595.112.07 nvml=ok
+[europa] loaded=595.112.07 disk=595.112.07 nvml=ok
