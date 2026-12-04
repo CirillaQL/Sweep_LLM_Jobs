@@ -2042,3 +2042,39 @@ INFO:     Shutting down
 INFO:     Waiting for application shutdown.
 INFO:     Application shutdown complete.
 INFO:     Finished server process [499037]
+srun: forcing job termination
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-europa: error: *** STEP 314045.133 ON europa CANCELLED AT 2026-12-04T19:27:03 ***
+slurmstepd-uranus: error: *** STEP 314045.132 ON uranus CANCELLED AT 2026-12-04T19:27:03 ***
+srun: error: europa: task 0: Killed
+srun: error: uranus: task 0: Killed
+CanaTune controller: reset http://10.1.0.5:9345 GPU 0: ok
+CanaTune controller: reset http://10.1.0.5:9345 GPU 1: ok
+CanaTune controller: reset http://10.1.0.5:9345 GPU 2: ok
+CanaTune controller: reset http://10.1.0.5:9345 GPU 3: ok
+CanaTune controller: reset http://10.1.0.2:9345 GPU 0: ok
+CanaTune controller: reset http://10.1.0.2:9345 GPU 1: ok
+CanaTune controller: reset http://10.1.0.2:9345 GPU 2: ok
+CanaTune controller: reset http://10.1.0.2:9345 GPU 3: ok
+srun: forcing job termination
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-europa: error: *** STEP 314045.130 ON europa CANCELLED AT 2026-12-04T19:27:05 ***
+slurmstepd-uranus: error: *** STEP 314045.131 ON uranus CANCELLED AT 2026-12-04T19:27:05 ***
+srun: error: uranus: task 0: Killed
+srun: error: europa: task 0: Killed
+bench: {"mode": "baseline", "ready_s": 350.5, "clocks_at_start": [{"agent": "http://10.1.0.2:9345", "index": 0, "sm_mhz": 2040}, {"agent": "http://10.1.0.2:9345", "index": 1, "sm_mhz": 2040}, {"agent": "http://10.1.0.2:9345", "index": 2, "sm_mhz": 2040}, {"agent": "http://10.1.0.2:9345", "index": 3, "sm_mhz": 2040}, {"agent": "http://10.1.0.5:9345", "index": 0, "sm_mhz": 2520}, {"agent": "http://10.1.0.5:9345", "index": 1, "sm_mhz": 2520}, {"agent": "http://10.1.0.5:9345", "index": 2, "sm_mhz": 2520}, {"agent": "http://10.1.0.5:9345", "index": 3, "sm_mhz": 2520}], "locked_clocks": {"prefill_mhz": 1800, "decode_mhz": 1170}, "clocks_after_lock": [{"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 0, "target_mhz": 1800, "sm_mhz": 1800}, {"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 1, "target_mhz": 1800, "sm_mhz": 1800}, {"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 2, "target_mhz": 1800, "sm_mhz": 1800}, {"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 3, "target_mhz": 1800, "sm_mhz": 1800}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 0, "target_mhz": 1170, "sm_mhz": 1170}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 1, "target_mhz": 1170, "sm_mhz": 1170}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 2, "target_mhz": 1170, "sm_mhz": 1170}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 3, "target_mhz": 1170, "sm_mhz": 1170}], "status": "done", "controller_exit": 143}
+RESULT_srr_r2=ok
+RESULT= b0_r1:0 fill_r1:0 s0900_1020:0 s1080_1170:0 s1260_1020:0 s1440_1170:0 s1800_1170:0 s2520_2040:0 srr_r1:0 pkmodel_r1:0 pkl1_r1:0 frz_r1:0 frz_r2:0 pkl1_r2:0 pkmodel_r2:0 srr_r2:0
+--- teardown 2026-12-04T19:27:07+01:00
+[uranus] reset 0 ok
+[uranus] 0, GPU-6755bd3b-01b2-2c3d-ffd4-0bd39bfa5cbf, 345 MHz, 0x0000000000000001
+[uranus] reset 1 ok
+[uranus] 1, GPU-f86d44b5-2a98-9fec-5dfa-846305de5c6e, 210 MHz, 0x0000000000000001
+[uranus] reset 2 ok
+[uranus] 2, GPU-486e3468-ebed-0ab2-d394-075b52e54509, 210 MHz, 0x0000000000000001
+[uranus] reset 3 ok
+[uranus] 3, GPU-cf1b5b7d-8763-6525-9981-6475b78f93ef, 210 MHz, 0x0000000000000001
