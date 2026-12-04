@@ -1510,3 +1510,26 @@ bench: burstgpt_r4_6rps: 1080 prompts at 6 req/s
 bench: burstgpt_r4_6rps: exit 0, 297 s of load
 bench: burstgpt_r5_8rps: 1440 prompts at 8 req/s
 bench: burstgpt_r5_8rps: exit 0, 291 s of load
+bench: sharegpt_r0_0.5rps: exit=0 ok=90/90 goodput=1.0 ttft_p95=387.5054360105423 energy_j=72616.96303195477 J/tok=4.286715645333812 modes={'energy': 181}
+bench: sharegpt_r1_1rps: exit=0 ok=180/180 goodput=1.0 ttft_p95=410.4908620065544 energy_j=73824.23700625182 J/tok=2.2015398862688045 modes={'energy': 182}
+bench: sharegpt_r2_2rps: exit=0 ok=360/360 goodput=0.9972222222222222 ttft_p95=482.0317909907317 energy_j=76392.69445828437 J/tok=1.118160047691516 modes={'energy': 153, 'confirming': 29}
+bench: sharegpt_r3_4rps: exit=0 ok=720/720 goodput=0.9680555555555556 ttft_p95=532.9534920019796 energy_j=95774.20392047215 J/tok=0.6890974128177296 modes={'energy': 58, 'confirming': 38, 'expanding': 57, 'full_effort': 28}
+bench: sharegpt_r4_6rps: exit=0 ok=1080/1080 goodput=0.9657407407407408 ttft_p95=573.7176289985655 energy_j=99335.70494223404 J/tok=0.4752131468671797 modes={'energy': 6, 'confirming': 4, 'expanding': 169}
+bench: sharegpt_r5_8rps: exit=0 ok=1440/1440 goodput=0.9715277777777778 ttft_p95=535.432848992059 energy_j=128341.42932302284 J/tok=0.46506920997464446 modes={'energy': 1, 'expanding': 16, 'full_effort': 160}
+bench: burstgpt_r0_0.5rps: exit=0 ok=90/90 goodput=1.0 ttft_p95=432.34949799079914 energy_j=99410.18248780108 J/tok=9.892544779361238 modes={'energy': 124, 'warning': 118}
+bench: burstgpt_r1_1rps: exit=0 ok=180/180 goodput=0.9944444444444445 ttft_p95=475.011563001317 energy_j=126712.88904940749 J/tok=4.542983258619227 modes={'energy': 119, 'warning': 85, 'confirming': 1, 'expanding': 43, 'full_effort': 29}
+bench: burstgpt_r2_2rps: exit=0 ok=360/360 goodput=0.9777777777777777 ttft_p95=534.3540440080687 energy_j=145455.94902299021 J/tok=2.913897772807208 modes={'energy': 130, 'warning': 62, 'confirming': 36, 'expanding': 82}
+bench: burstgpt_r3_4rps: exit=0 ok=720/720 goodput=0.9791666666666666 ttft_p95=548.3974920061883 energy_j=153169.47811483097 J/tok=1.6718091019857342 modes={'energy': 60, 'confirming': 8, 'expanding': 35, 'full_effort': 141}
+bench: burstgpt_r4_6rps: exit=0 ok=1080/1080 goodput=0.9583333333333334 ttft_p95=573.2604750082828 energy_j=177598.24489487841 J/tok=1.3649119246130668 modes={'energy': 73, 'confirming': 1, 'expanding': 7, 'full_effort': 188}
+bench: burstgpt_r5_8rps: exit=0 ok=1440/1440 goodput=0.5895833333333333 ttft_p95=22883.753754998907 energy_j=186538.4172069812 J/tok=1.1017110934340981 modes={'energy': 46, 'confirming': 1, 'expanding': 5, 'full_effort': 211}
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [407511]
+srun: forcing job termination
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-europa: error: *** STEP 314045.101 ON europa CANCELLED AT 2026-12-04T15:05:12 ***
+slurmstepd-uranus: error: *** STEP 314045.100 ON uranus CANCELLED AT 2026-12-04T15:05:12 ***
+srun: error: uranus: task 0: Killed
