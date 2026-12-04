@@ -243,3 +243,52 @@ bench: burstgpt_r4_6rps: 1080 prompts at 6 req/s
 bench: burstgpt_r4_6rps: exit 0, 297 s of load
 bench: burstgpt_r5_8rps: 1440 prompts at 8 req/s
 bench: burstgpt_r5_8rps: exit 0, 290 s of load
+bench: sharegpt_r0_0.5rps: exit=0 ok=90/90 goodput=1.0 ttft_p95=386.6577579974546 energy_j=72804.13843589484 J/tok=4.297764960796626 modes={'energy': 181}
+bench: sharegpt_r1_1rps: exit=0 ok=180/180 goodput=1.0 ttft_p95=417.9783489962574 energy_j=73794.95341899812 J/tok=2.200666609578568 modes={'energy': 181}
+bench: sharegpt_r2_2rps: exit=0 ok=360/360 goodput=1.0 ttft_p95=474.4282879983075 energy_j=76433.68200455439 J/tok=1.1187599825022598 modes={'energy': 155, 'confirming': 28}
+bench: sharegpt_r3_4rps: exit=0 ok=720/720 goodput=0.9763888888888889 ttft_p95=530.3346669970779 energy_j=88128.14929591643 J/tok=0.6342801262103355 modes={'energy': 68, 'confirming': 33, 'expanding': 81}
+bench: sharegpt_r4_6rps: exit=0 ok=1078/1080 goodput=0.9527777777777777 ttft_p95=586.1679929948878 energy_j=107035.9992368548 J/tok=0.5143859443826071 modes={'energy': 3, 'confirming': 1, 'expanding': 113, 'full_effort': 60}
+bench: sharegpt_r5_8rps: exit=0 ok=1440/1440 goodput=0.9604166666666667 ttft_p95=582.5408230011817 energy_j=124573.9330956334 J/tok=0.4514447918811118 modes={'confirming': 1, 'expanding': 43, 'full_effort': 132}
+bench: burstgpt_r0_0.5rps: exit=0 ok=90/90 goodput=1.0 ttft_p95=431.5586640004767 energy_j=99279.94162097762 J/tok=9.879584199520114 modes={'energy': 124, 'warning': 118}
+bench: burstgpt_r1_1rps: exit=0 ok=180/180 goodput=0.9888888888888889 ttft_p95=472.16179100360023 energy_j=120628.92874689757 J/tok=4.324857620353419 modes={'energy': 113, 'warning': 85, 'confirming': 1, 'expanding': 83}
+bench: burstgpt_r2_2rps: exit=0 ok=360/360 goodput=0.975 ttft_p95=578.3494200004498 energy_j=145036.64185302795 J/tok=2.905497853540365 modes={'energy': 124, 'warning': 59, 'confirming': 37, 'expanding': 90}
+bench: burstgpt_r3_4rps: exit=0 ok=720/720 goodput=0.9527777777777777 ttft_p95=589.2759389971616 energy_j=144579.46830753266 J/tok=1.5780511499528773 modes={'energy': 41, 'warning': 15, 'expanding': 99, 'full_effort': 73, 'confirming': 9}
+bench: burstgpt_r4_6rps: exit=0 ok=1080/1080 goodput=0.9537037037037037 ttft_p95=590.2624449954601 energy_j=176409.26770771173 J/tok=1.3557741702291917 modes={'energy': 75, 'warning': 1, 'confirming': 2, 'expanding': 9, 'full_effort': 182}
+bench: burstgpt_r5_8rps: exit=0 ok=1440/1440 goodput=0.5993055555555555 ttft_p95=21308.09031699755 energy_j=183860.374786314 J/tok=1.0858943566583037 modes={'energy': 50, 'confirming': 2, 'expanding': 5, 'full_effort': 205}
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [165781]
+srun: forcing job termination
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-europa: error: *** STEP 314045.20 ON europa CANCELLED AT 2026-12-04T04:15:41 ***
+slurmstepd-uranus: error: *** STEP 314045.21 ON uranus CANCELLED AT 2026-12-04T04:15:41 ***
+srun: error: europa: task 0: Killed
+srun: error: uranus: task 0: Killed
+CanaTune controller: reset http://10.1.0.5:9345 GPU 0: ok
+CanaTune controller: reset http://10.1.0.5:9345 GPU 1: ok
+CanaTune controller: reset http://10.1.0.5:9345 GPU 2: ok
+CanaTune controller: reset http://10.1.0.5:9345 GPU 3: ok
+CanaTune controller: reset http://10.1.0.2:9345 GPU 0: ok
+CanaTune controller: reset http://10.1.0.2:9345 GPU 1: ok
+CanaTune controller: reset http://10.1.0.2:9345 GPU 2: ok
+CanaTune controller: reset http://10.1.0.2:9345 GPU 3: ok
+srun: forcing job termination
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-europa: error: *** STEP 314045.19 ON europa CANCELLED AT 2026-12-04T04:15:43 ***
+slurmstepd-uranus: error: *** STEP 314045.18 ON uranus CANCELLED AT 2026-12-04T04:15:43 ***
+srun: error: europa: task 0: Killed
+srun: error: uranus: task 0: Killed
+bench: {"mode": "cantune", "ready_s": 350.5, "published_s": 3591.2, "reached_h": true, "status": "done", "controller_exit": 143}
+RESULT_fill_r1=ok
+fill_r1 clock_errors=0
+fill_r1 redirect=42
+fill_r1 p_slot_update=0
+fill_r1 kv_gate_update=0
+fill_r1 admission_calibration=1
+fill_r1 kv_overflow_or_drop=873
+--- preflight and clock reset before s0900_1020
