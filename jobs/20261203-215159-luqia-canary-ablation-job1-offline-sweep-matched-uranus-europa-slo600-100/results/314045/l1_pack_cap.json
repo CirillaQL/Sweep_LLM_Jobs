@@ -1,0 +1,588 @@
+{
+ "rule": "Canary\u6d88\u878d_v2.md section 2: buckets by in_flight_at_dispatch (>= 20 requests), first Wilson UCB(z=1.28) > 0.10 ends the safe range, cap = last safe n + 1, min over workloads",
+ "slo": "600/100",
+ "run": "/data/users/chjing/Sweep_LLM_Jobs_broker/jobs/20261203-215159-luqia-canary-ablation-job1-offline-sweep-matched-uranus-europa-slo600-100/results/314045/s1800_1170",
+ "cap_l1": 16,
+ "workloads": {
+  "burstgpt": {
+   "cap": 16,
+   "flag": null,
+   "blocks": [
+    {
+     "n_lo": 0,
+     "n_hi": 0,
+     "requests": 111,
+     "violations": 0,
+     "ucb": 0.0145
+    },
+    {
+     "n_lo": 1,
+     "n_hi": 1,
+     "requests": 153,
+     "violations": 1,
+     "ucb": 0.0216
+    },
+    {
+     "n_lo": 2,
+     "n_hi": 2,
+     "requests": 126,
+     "violations": 0,
+     "ucb": 0.0128
+    },
+    {
+     "n_lo": 3,
+     "n_hi": 3,
+     "requests": 164,
+     "violations": 0,
+     "ucb": 0.0099
+    },
+    {
+     "n_lo": 4,
+     "n_hi": 4,
+     "requests": 159,
+     "violations": 0,
+     "ucb": 0.0102
+    },
+    {
+     "n_lo": 5,
+     "n_hi": 5,
+     "requests": 166,
+     "violations": 0,
+     "ucb": 0.0098
+    },
+    {
+     "n_lo": 6,
+     "n_hi": 6,
+     "requests": 140,
+     "violations": 1,
+     "ucb": 0.0235
+    },
+    {
+     "n_lo": 7,
+     "n_hi": 7,
+     "requests": 163,
+     "violations": 1,
+     "ucb": 0.0203
+    },
+    {
+     "n_lo": 8,
+     "n_hi": 8,
+     "requests": 182,
+     "violations": 1,
+     "ucb": 0.0182
+    },
+    {
+     "n_lo": 9,
+     "n_hi": 9,
+     "requests": 198,
+     "violations": 1,
+     "ucb": 0.0167
+    },
+    {
+     "n_lo": 10,
+     "n_hi": 10,
+     "requests": 200,
+     "violations": 2,
+     "ucb": 0.0238
+    },
+    {
+     "n_lo": 11,
+     "n_hi": 11,
+     "requests": 183,
+     "violations": 3,
+     "ucb": 0.0334
+    },
+    {
+     "n_lo": 12,
+     "n_hi": 12,
+     "requests": 171,
+     "violations": 1,
+     "ucb": 0.0193
+    },
+    {
+     "n_lo": 13,
+     "n_hi": 13,
+     "requests": 168,
+     "violations": 2,
+     "ucb": 0.0283
+    },
+    {
+     "n_lo": 14,
+     "n_hi": 14,
+     "requests": 182,
+     "violations": 7,
+     "ucb": 0.0612
+    },
+    {
+     "n_lo": 15,
+     "n_hi": 15,
+     "requests": 158,
+     "violations": 9,
+     "ucb": 0.0854
+    },
+    {
+     "n_lo": 16,
+     "n_hi": 16,
+     "requests": 131,
+     "violations": 9,
+     "ucb": 0.1026
+    },
+    {
+     "n_lo": 17,
+     "n_hi": 17,
+     "requests": 144,
+     "violations": 18,
+     "ucb": 0.1645
+    },
+    {
+     "n_lo": 18,
+     "n_hi": 18,
+     "requests": 126,
+     "violations": 14,
+     "ucb": 0.1521
+    },
+    {
+     "n_lo": 19,
+     "n_hi": 19,
+     "requests": 94,
+     "violations": 17,
+     "ucb": 0.237
+    },
+    {
+     "n_lo": 20,
+     "n_hi": 20,
+     "requests": 59,
+     "violations": 15,
+     "ucb": 0.3328
+    },
+    {
+     "n_lo": 21,
+     "n_hi": 21,
+     "requests": 52,
+     "violations": 14,
+     "ucb": 0.3541
+    },
+    {
+     "n_lo": 22,
+     "n_hi": 22,
+     "requests": 43,
+     "violations": 27,
+     "ucb": 0.7159
+    },
+    {
+     "n_lo": 23,
+     "n_hi": 23,
+     "requests": 24,
+     "violations": 18,
+     "ucb": 0.8446
+    },
+    {
+     "n_lo": 24,
+     "n_hi": 25,
+     "requests": 34,
+     "violations": 30,
+     "ucb": 0.9361
+    },
+    {
+     "n_lo": 26,
+     "n_hi": 26,
+     "requests": 26,
+     "violations": 26,
+     "ucb": 1.0
+    },
+    {
+     "n_lo": 27,
+     "n_hi": 27,
+     "requests": 29,
+     "violations": 28,
+     "ucb": 0.9896
+    },
+    {
+     "n_lo": 28,
+     "n_hi": 28,
+     "requests": 32,
+     "violations": 32,
+     "ucb": 1.0
+    },
+    {
+     "n_lo": 29,
+     "n_hi": 29,
+     "requests": 28,
+     "violations": 28,
+     "ucb": 1.0
+    },
+    {
+     "n_lo": 30,
+     "n_hi": 30,
+     "requests": 22,
+     "violations": 22,
+     "ucb": 1.0
+    },
+    {
+     "n_lo": 31,
+     "n_hi": 32,
+     "requests": 26,
+     "violations": 26,
+     "ucb": 1.0
+    },
+    {
+     "n_lo": 33,
+     "n_hi": 34,
+     "requests": 27,
+     "violations": 27,
+     "ucb": 1.0
+    },
+    {
+     "n_lo": 35,
+     "n_hi": 37,
+     "requests": 34,
+     "violations": 34,
+     "ucb": 1.0
+    },
+    {
+     "n_lo": 38,
+     "n_hi": 39,
+     "requests": 26,
+     "violations": 26,
+     "ucb": 1.0
+    },
+    {
+     "n_lo": 40,
+     "n_hi": 41,
+     "requests": 27,
+     "violations": 27,
+     "ucb": 1.0
+    },
+    {
+     "n_lo": 42,
+     "n_hi": 43,
+     "requests": 29,
+     "violations": 29,
+     "ucb": 1.0
+    },
+    {
+     "n_lo": 44,
+     "n_hi": 45,
+     "requests": 26,
+     "violations": 26,
+     "ucb": 1.0
+    },
+    {
+     "n_lo": 46,
+     "n_hi": 47,
+     "requests": 26,
+     "violations": 26,
+     "ucb": 1.0
+    },
+    {
+     "n_lo": 48,
+     "n_hi": 49,
+     "requests": 33,
+     "violations": 33,
+     "ucb": 1.0
+    },
+    {
+     "n_lo": 50,
+     "n_hi": 50,
+     "requests": 21,
+     "violations": 21,
+     "ucb": 1.0
+    },
+    {
+     "n_lo": 51,
+     "n_hi": 52,
+     "requests": 26,
+     "violations": 26,
+     "ucb": 1.0
+    },
+    {
+     "n_lo": 53,
+     "n_hi": 54,
+     "requests": 24,
+     "violations": 24,
+     "ucb": 1.0
+    },
+    {
+     "n_lo": 55,
+     "n_hi": 56,
+     "requests": 20,
+     "violations": 20,
+     "ucb": 1.0
+    },
+    {
+     "n_lo": 57,
+     "n_hi": 58,
+     "requests": 31,
+     "violations": 31,
+     "ucb": 1.0
+    },
+    {
+     "n_lo": 59,
+     "n_hi": 67,
+     "requests": 26,
+     "violations": 26,
+     "ucb": 1.0
+    }
+   ],
+   "little_check": {
+    "per_group_rps": 1.5,
+    "in_flight": 14.7
+   }
+  },
+  "sharegpt": {
+   "cap": 36,
+   "flag": "right_censored",
+   "blocks": [
+    {
+     "n_lo": 0,
+     "n_hi": 0,
+     "requests": 50,
+     "violations": 1,
+     "ucb": 0.0644
+    },
+    {
+     "n_lo": 1,
+     "n_hi": 1,
+     "requests": 93,
+     "violations": 4,
+     "ucb": 0.0788
+    },
+    {
+     "n_lo": 2,
+     "n_hi": 2,
+     "requests": 107,
+     "violations": 0,
+     "ucb": 0.0151
+    },
+    {
+     "n_lo": 3,
+     "n_hi": 3,
+     "requests": 98,
+     "violations": 0,
+     "ucb": 0.0164
+    },
+    {
+     "n_lo": 4,
+     "n_hi": 4,
+     "requests": 126,
+     "violations": 0,
+     "ucb": 0.0128
+    },
+    {
+     "n_lo": 5,
+     "n_hi": 5,
+     "requests": 96,
+     "violations": 1,
+     "ucb": 0.0341
+    },
+    {
+     "n_lo": 6,
+     "n_hi": 6,
+     "requests": 79,
+     "violations": 0,
+     "ucb": 0.0203
+    },
+    {
+     "n_lo": 7,
+     "n_hi": 7,
+     "requests": 88,
+     "violations": 0,
+     "ucb": 0.0183
+    },
+    {
+     "n_lo": 8,
+     "n_hi": 8,
+     "requests": 64,
+     "violations": 0,
+     "ucb": 0.025
+    },
+    {
+     "n_lo": 9,
+     "n_hi": 9,
+     "requests": 60,
+     "violations": 0,
+     "ucb": 0.0266
+    },
+    {
+     "n_lo": 10,
+     "n_hi": 10,
+     "requests": 89,
+     "violations": 0,
+     "ucb": 0.0181
+    },
+    {
+     "n_lo": 11,
+     "n_hi": 11,
+     "requests": 116,
+     "violations": 0,
+     "ucb": 0.0139
+    },
+    {
+     "n_lo": 12,
+     "n_hi": 12,
+     "requests": 114,
+     "violations": 1,
+     "ucb": 0.0288
+    },
+    {
+     "n_lo": 13,
+     "n_hi": 13,
+     "requests": 120,
+     "violations": 1,
+     "ucb": 0.0274
+    },
+    {
+     "n_lo": 14,
+     "n_hi": 14,
+     "requests": 131,
+     "violations": 2,
+     "ucb": 0.0361
+    },
+    {
+     "n_lo": 15,
+     "n_hi": 15,
+     "requests": 111,
+     "violations": 0,
+     "ucb": 0.0145
+    },
+    {
+     "n_lo": 16,
+     "n_hi": 16,
+     "requests": 70,
+     "violations": 0,
+     "ucb": 0.0229
+    },
+    {
+     "n_lo": 17,
+     "n_hi": 17,
+     "requests": 67,
+     "violations": 0,
+     "ucb": 0.0239
+    },
+    {
+     "n_lo": 18,
+     "n_hi": 18,
+     "requests": 78,
+     "violations": 0,
+     "ucb": 0.0206
+    },
+    {
+     "n_lo": 19,
+     "n_hi": 19,
+     "requests": 148,
+     "violations": 2,
+     "ucb": 0.032
+    },
+    {
+     "n_lo": 20,
+     "n_hi": 20,
+     "requests": 143,
+     "violations": 0,
+     "ucb": 0.0113
+    },
+    {
+     "n_lo": 21,
+     "n_hi": 21,
+     "requests": 115,
+     "violations": 0,
+     "ucb": 0.014
+    },
+    {
+     "n_lo": 22,
+     "n_hi": 22,
+     "requests": 123,
+     "violations": 1,
+     "ucb": 0.0268
+    },
+    {
+     "n_lo": 23,
+     "n_hi": 23,
+     "requests": 159,
+     "violations": 0,
+     "ucb": 0.0102
+    },
+    {
+     "n_lo": 24,
+     "n_hi": 24,
+     "requests": 138,
+     "violations": 1,
+     "ucb": 0.0239
+    },
+    {
+     "n_lo": 25,
+     "n_hi": 25,
+     "requests": 118,
+     "violations": 0,
+     "ucb": 0.0137
+    },
+    {
+     "n_lo": 26,
+     "n_hi": 26,
+     "requests": 128,
+     "violations": 2,
+     "ucb": 0.037
+    },
+    {
+     "n_lo": 27,
+     "n_hi": 27,
+     "requests": 166,
+     "violations": 7,
+     "ucb": 0.067
+    },
+    {
+     "n_lo": 28,
+     "n_hi": 28,
+     "requests": 169,
+     "violations": 0,
+     "ucb": 0.0096
+    },
+    {
+     "n_lo": 29,
+     "n_hi": 29,
+     "requests": 154,
+     "violations": 3,
+     "ucb": 0.0396
+    },
+    {
+     "n_lo": 30,
+     "n_hi": 30,
+     "requests": 150,
+     "violations": 0,
+     "ucb": 0.0108
+    },
+    {
+     "n_lo": 31,
+     "n_hi": 31,
+     "requests": 114,
+     "violations": 0,
+     "ucb": 0.0142
+    },
+    {
+     "n_lo": 32,
+     "n_hi": 32,
+     "requests": 112,
+     "violations": 1,
+     "ucb": 0.0293
+    },
+    {
+     "n_lo": 33,
+     "n_hi": 33,
+     "requests": 91,
+     "violations": 0,
+     "ucb": 0.0177
+    },
+    {
+     "n_lo": 34,
+     "n_hi": 35,
+     "requests": 85,
+     "violations": 0,
+     "ucb": 0.0189
+    }
+   ],
+   "little_check": {
+    "per_group_rps": 2.0,
+    "in_flight": 29.02
+   }
+  }
+ }
+}

@@ -1,0 +1,460 @@
+{
+ "rule": "attainment >= A_ref - 0.5 pt at every stage, min total energy",
+ "slo": "600/100",
+ "fstar": "1800/1170",
+ "fstar_run": "s1800_1170",
+ "fstar_fallback": true,
+ "fstar_b": "1800/1170",
+ "fstar_b_run": "s1800_1170",
+ "fstar_b_fallback": true,
+ "oracle": {
+  "sharegpt_r0_0.5rps": "900/1020",
+  "sharegpt_r1_1rps": "900/1020",
+  "sharegpt_r2_2rps": "1800/1170",
+  "sharegpt_r3_4rps": "900/1020",
+  "sharegpt_r4_6rps": "900/1020",
+  "sharegpt_r5_8rps": "900/1020",
+  "burstgpt_r0_0.5rps": "900/1020",
+  "burstgpt_r1_1rps": "1800/1170",
+  "burstgpt_r2_2rps": "1260/1020",
+  "burstgpt_r3_4rps": "1260/1020",
+  "burstgpt_r4_6rps": null,
+  "burstgpt_r5_8rps": "2520/2040"
+ },
+ "candidates": {
+  "s0900_1020": {
+   "clocks": "900/1020",
+   "missed": [
+    "sharegpt_r2_2rps",
+    "burstgpt_r1_1rps",
+    "burstgpt_r2_2rps",
+    "burstgpt_r3_4rps",
+    "burstgpt_r4_6rps",
+    "burstgpt_r5_8rps"
+   ],
+   "energy_j": 1423873.9527799976,
+   "stages": {
+    "sharegpt_r0_0.5rps": {
+     "attainment": 1.0,
+     "energy_j": 86624.69587909817,
+     "met": true
+    },
+    "sharegpt_r1_1rps": {
+     "attainment": 1.0,
+     "energy_j": 92261.05597022272,
+     "met": true
+    },
+    "sharegpt_r2_2rps": {
+     "attainment": 0.9916666666666667,
+     "energy_j": 95288.6364207711,
+     "met": false
+    },
+    "sharegpt_r3_4rps": {
+     "attainment": 0.9930555555555556,
+     "energy_j": 99563.43937468027,
+     "met": true
+    },
+    "sharegpt_r4_6rps": {
+     "attainment": 0.9796296296296296,
+     "energy_j": 103710.13588729201,
+     "met": true
+    },
+    "sharegpt_r5_8rps": {
+     "attainment": 0.9805555555555555,
+     "energy_j": 107177.95745338344,
+     "met": true
+    },
+    "burstgpt_r0_0.5rps": {
+     "attainment": 1.0,
+     "energy_j": 104631.87321647166,
+     "met": true
+    },
+    "burstgpt_r1_1rps": {
+     "attainment": 0.9444444444444444,
+     "energy_j": 130058.14699701549,
+     "met": false
+    },
+    "burstgpt_r2_2rps": {
+     "attainment": 0.9472222222222222,
+     "energy_j": 151403.7389991815,
+     "met": false
+    },
+    "burstgpt_r3_4rps": {
+     "attainment": 0.9083333333333333,
+     "energy_j": 137594.31745023775,
+     "met": false
+    },
+    "burstgpt_r4_6rps": {
+     "attainment": 0.8101851851851852,
+     "energy_j": 154311.06101559236,
+     "met": false
+    },
+    "burstgpt_r5_8rps": {
+     "attainment": 0.46319444444444446,
+     "energy_j": 161248.89411605094,
+     "met": false
+    }
+   }
+  },
+  "s1080_1170": {
+   "clocks": "1080/1170",
+   "missed": [
+    "sharegpt_r2_2rps",
+    "burstgpt_r1_1rps",
+    "burstgpt_r2_2rps",
+    "burstgpt_r4_6rps",
+    "burstgpt_r5_8rps"
+   ],
+   "energy_j": 1444870.6059735566,
+   "stages": {
+    "sharegpt_r0_0.5rps": {
+     "attainment": 1.0,
+     "energy_j": 88272.93129264927,
+     "met": true
+    },
+    "sharegpt_r1_1rps": {
+     "attainment": 1.0,
+     "energy_j": 94034.51766252256,
+     "met": true
+    },
+    "sharegpt_r2_2rps": {
+     "attainment": 0.9916666666666667,
+     "energy_j": 97202.2158847053,
+     "met": false
+    },
+    "sharegpt_r3_4rps": {
+     "attainment": 0.9833333333333333,
+     "energy_j": 101507.76002013397,
+     "met": true
+    },
+    "sharegpt_r4_6rps": {
+     "attainment": 0.9888888888888889,
+     "energy_j": 105886.50593245149,
+     "met": true
+    },
+    "sharegpt_r5_8rps": {
+     "attainment": 0.9784722222222222,
+     "energy_j": 109367.99346808791,
+     "met": true
+    },
+    "burstgpt_r0_0.5rps": {
+     "attainment": 1.0,
+     "energy_j": 106258.00988528895,
+     "met": true
+    },
+    "burstgpt_r1_1rps": {
+     "attainment": 0.9833333333333333,
+     "energy_j": 131651.96405779148,
+     "met": false
+    },
+    "burstgpt_r2_2rps": {
+     "attainment": 0.9666666666666667,
+     "energy_j": 153379.7180039654,
+     "met": false
+    },
+    "burstgpt_r3_4rps": {
+     "attainment": 0.9513888888888888,
+     "energy_j": 139218.87547678305,
+     "met": true
+    },
+    "burstgpt_r4_6rps": {
+     "attainment": 0.85,
+     "energy_j": 156007.0348301201,
+     "met": false
+    },
+    "burstgpt_r5_8rps": {
+     "attainment": 0.53125,
+     "energy_j": 162083.07945905687,
+     "met": false
+    }
+   }
+  },
+  "s1260_1020": {
+   "clocks": "1260/1020",
+   "missed": [
+    "sharegpt_r2_2rps",
+    "burstgpt_r1_1rps",
+    "burstgpt_r4_6rps",
+    "burstgpt_r5_8rps"
+   ],
+   "energy_j": 1440197.3105685594,
+   "stages": {
+    "sharegpt_r0_0.5rps": {
+     "attainment": 1.0,
+     "energy_j": 87666.21372832607,
+     "met": true
+    },
+    "sharegpt_r1_1rps": {
+     "attainment": 1.0,
+     "energy_j": 93394.71844142723,
+     "met": true
+    },
+    "sharegpt_r2_2rps": {
+     "attainment": 0.9944444444444445,
+     "energy_j": 96452.33101730848,
+     "met": false
+    },
+    "sharegpt_r3_4rps": {
+     "attainment": 0.9888888888888889,
+     "energy_j": 100828.12490416525,
+     "met": true
+    },
+    "sharegpt_r4_6rps": {
+     "attainment": 0.9824074074074074,
+     "energy_j": 105022.8096705091,
+     "met": true
+    },
+    "sharegpt_r5_8rps": {
+     "attainment": 0.9770833333333333,
+     "energy_j": 108482.02717795086,
+     "met": true
+    },
+    "burstgpt_r0_0.5rps": {
+     "attainment": 1.0,
+     "energy_j": 106165.80643527649,
+     "met": true
+    },
+    "burstgpt_r1_1rps": {
+     "attainment": 0.9833333333333333,
+     "energy_j": 131963.73677307987,
+     "met": false
+    },
+    "burstgpt_r2_2rps": {
+     "attainment": 0.975,
+     "energy_j": 153171.66041580986,
+     "met": true
+    },
+    "burstgpt_r3_4rps": {
+     "attainment": 0.9652777777777778,
+     "energy_j": 139009.2016261282,
+     "met": true
+    },
+    "burstgpt_r4_6rps": {
+     "attainment": 0.8546296296296296,
+     "energy_j": 155612.965333807,
+     "met": false
+    },
+    "burstgpt_r5_8rps": {
+     "attainment": 0.48680555555555555,
+     "energy_j": 162427.71504477118,
+     "met": false
+    }
+   }
+  },
+  "s1440_1170": {
+   "clocks": "1440/1170",
+   "missed": [
+    "sharegpt_r2_2rps",
+    "burstgpt_r1_1rps",
+    "burstgpt_r4_6rps",
+    "burstgpt_r5_8rps"
+   ],
+   "energy_j": 1460774.2278594573,
+   "stages": {
+    "sharegpt_r0_0.5rps": {
+     "attainment": 1.0,
+     "energy_j": 89149.2497003417,
+     "met": true
+    },
+    "sharegpt_r1_1rps": {
+     "attainment": 1.0,
+     "energy_j": 94992.8788978634,
+     "met": true
+    },
+    "sharegpt_r2_2rps": {
+     "attainment": 0.9944444444444445,
+     "energy_j": 98180.12687939,
+     "met": false
+    },
+    "sharegpt_r3_4rps": {
+     "attainment": 0.9847222222222223,
+     "energy_j": 102616.99745397853,
+     "met": true
+    },
+    "sharegpt_r4_6rps": {
+     "attainment": 0.9907407407407407,
+     "energy_j": 107111.29675876403,
+     "met": true
+    },
+    "sharegpt_r5_8rps": {
+     "attainment": 0.9833333333333333,
+     "energy_j": 110713.28837094808,
+     "met": true
+    },
+    "burstgpt_r0_0.5rps": {
+     "attainment": 1.0,
+     "energy_j": 107469.27572552298,
+     "met": true
+    },
+    "burstgpt_r1_1rps": {
+     "attainment": 0.9833333333333333,
+     "energy_j": 133184.40943627144,
+     "met": false
+    },
+    "burstgpt_r2_2rps": {
+     "attainment": 0.9972222222222222,
+     "energy_j": 155055.545393656,
+     "met": true
+    },
+    "burstgpt_r3_4rps": {
+     "attainment": 0.975,
+     "energy_j": 140543.8604894147,
+     "met": true
+    },
+    "burstgpt_r4_6rps": {
+     "attainment": 0.887962962962963,
+     "energy_j": 157307.58202954743,
+     "met": false
+    },
+    "burstgpt_r5_8rps": {
+     "attainment": 0.5555555555555556,
+     "energy_j": 164449.71672375893,
+     "met": false
+    }
+   }
+  },
+  "s1800_1170": {
+   "clocks": "1800/1170",
+   "missed": [
+    "burstgpt_r4_6rps",
+    "burstgpt_r5_8rps"
+   ],
+   "energy_j": 1476480.978677806,
+   "stages": {
+    "sharegpt_r0_0.5rps": {
+     "attainment": 1.0,
+     "energy_j": 90229.16840844536,
+     "met": true
+    },
+    "sharegpt_r1_1rps": {
+     "attainment": 1.0,
+     "energy_j": 96147.26458014989,
+     "met": true
+    },
+    "sharegpt_r2_2rps": {
+     "attainment": 0.9972222222222222,
+     "energy_j": 99371.25477458,
+     "met": true
+    },
+    "sharegpt_r3_4rps": {
+     "attainment": 0.9972222222222222,
+     "energy_j": 103716.627135046,
+     "met": true
+    },
+    "sharegpt_r4_6rps": {
+     "attainment": 0.9907407407407407,
+     "energy_j": 108100.56221328664,
+     "met": true
+    },
+    "sharegpt_r5_8rps": {
+     "attainment": 0.9777777777777777,
+     "energy_j": 111742.75638278032,
+     "met": true
+    },
+    "burstgpt_r0_0.5rps": {
+     "attainment": 1.0,
+     "energy_j": 108891.03479689908,
+     "met": true
+    },
+    "burstgpt_r1_1rps": {
+     "attainment": 1.0,
+     "energy_j": 134634.61607073425,
+     "met": true
+    },
+    "burstgpt_r2_2rps": {
+     "attainment": 0.9944444444444445,
+     "energy_j": 156502.33200225065,
+     "met": true
+    },
+    "burstgpt_r3_4rps": {
+     "attainment": 0.9944444444444445,
+     "energy_j": 141896.11925400016,
+     "met": true
+    },
+    "burstgpt_r4_6rps": {
+     "attainment": 0.9148148148148149,
+     "energy_j": 159112.3367279086,
+     "met": false
+    },
+    "burstgpt_r5_8rps": {
+     "attainment": 0.5527777777777778,
+     "energy_j": 166136.9063317249,
+     "met": false
+    }
+   }
+  },
+  "s2520_2040": {
+   "clocks": "2520/2040",
+   "missed": [
+    "sharegpt_r0_0.5rps",
+    "sharegpt_r2_2rps",
+    "sharegpt_r3_4rps",
+    "burstgpt_r2_2rps",
+    "burstgpt_r4_6rps"
+   ],
+   "energy_j": 1751015.2189685158,
+   "stages": {
+    "sharegpt_r0_0.5rps": {
+     "attainment": 0.9777777777777777,
+     "energy_j": 110092.85025178146,
+     "met": false
+    },
+    "sharegpt_r1_1rps": {
+     "attainment": 1.0,
+     "energy_j": 116524.03228689503,
+     "met": true
+    },
+    "sharegpt_r2_2rps": {
+     "attainment": 0.9916666666666667,
+     "energy_j": 119634.00375547886,
+     "met": false
+    },
+    "sharegpt_r3_4rps": {
+     "attainment": 0.9166666666666666,
+     "energy_j": 123323.42372104763,
+     "met": false
+    },
+    "sharegpt_r4_6rps": {
+     "attainment": 0.9861111111111112,
+     "energy_j": 127176.55714812374,
+     "met": true
+    },
+    "sharegpt_r5_8rps": {
+     "attainment": 0.9847222222222223,
+     "energy_j": 130980.95354504227,
+     "met": true
+    },
+    "burstgpt_r0_0.5rps": {
+     "attainment": 1.0,
+     "energy_j": 132579.58999379876,
+     "met": true
+    },
+    "burstgpt_r1_1rps": {
+     "attainment": 1.0,
+     "energy_j": 161650.14412802408,
+     "met": true
+    },
+    "burstgpt_r2_2rps": {
+     "attainment": 0.775,
+     "energy_j": 186259.85448486425,
+     "met": false
+    },
+    "burstgpt_r3_4rps": {
+     "attainment": 0.9944444444444445,
+     "energy_j": 167575.41234125852,
+     "met": true
+    },
+    "burstgpt_r4_6rps": {
+     "attainment": 0.9111111111111111,
+     "energy_j": 186355.65172114802,
+     "met": false
+    },
+    "burstgpt_r5_8rps": {
+     "attainment": 0.6125,
+     "energy_j": 188862.745591053,
+     "met": true
+    }
+   }
+  }
+ }
+}
