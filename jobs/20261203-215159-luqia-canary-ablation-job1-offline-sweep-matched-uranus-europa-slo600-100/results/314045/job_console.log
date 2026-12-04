@@ -1901,3 +1901,66 @@ bench: burstgpt_r4_6rps: 1080 prompts at 6 req/s
 bench: burstgpt_r4_6rps: exit 0, 305 s of load
 bench: burstgpt_r5_8rps: 1440 prompts at 8 req/s
 bench: burstgpt_r5_8rps: exit 0, 290 s of load
+bench: sharegpt_r0_0.5rps: exit=0 ok=90/90 goodput=1.0 ttft_p95=373.81667099543847 energy_j=74643.32636004066 J/tok=4.406335676507713 modes={}
+bench: sharegpt_r1_1rps: exit=0 ok=180/180 goodput=1.0 ttft_p95=403.6839689943008 energy_j=75757.22753393507 J/tok=2.2591843119892365 modes={}
+bench: sharegpt_r2_2rps: exit=0 ok=359/360 goodput=0.9861111111111112 ttft_p95=420.95228999096435 energy_j=84060.64958659219 J/tok=1.2304139344339378 modes={}
+bench: sharegpt_r3_4rps: exit=0 ok=720/720 goodput=0.9958333333333333 ttft_p95=468.9920529926894 energy_j=99075.90924015283 J/tok=0.7127865813907598 modes={}
+bench: sharegpt_r4_6rps: exit=0 ok=1080/1080 goodput=0.9629629629629629 ttft_p95=536.0890379961347 energy_j=106716.79733366681 J/tok=0.5110027740816653 modes={}
+bench: sharegpt_r5_8rps: exit=0 ok=1440/1440 goodput=0.9541666666666667 ttft_p95=581.3196549861459 energy_j=110637.02415785407 J/tok=0.4009212455485966 modes={}
+bench: burstgpt_r0_0.5rps: exit=0 ok=90/90 goodput=0.9111111111111111 ttft_p95=3035.8799249952426 energy_j=100141.65790030718 J/tok=9.965335645368413 modes={}
+bench: burstgpt_r1_1rps: exit=0 ok=180/180 goodput=0.9833333333333333 ttft_p95=538.5101349966135 energy_j=119980.39880995797 J/tok=4.301606152658755 modes={}
+bench: burstgpt_r2_2rps: exit=0 ok=360/360 goodput=0.7944444444444444 ttft_p95=5369.352458001231 energy_j=143167.04462510062 J/tok=2.8680444854581637 modes={}
+bench: burstgpt_r3_4rps: exit=0 ok=720/720 goodput=0.7138888888888889 ttft_p95=5895.144034991972 energy_j=136281.59368443728 J/tok=1.487481785267655 modes={}
+bench: burstgpt_r4_6rps: exit=0 ok=1080/1080 goodput=0.6472222222222223 ttft_p95=6829.4917159946635 energy_j=157090.70847875977 J/tok=1.2073034920783585 modes={}
+bench: burstgpt_r5_8rps: exit=0 ok=1440/1440 goodput=0.4125 ttft_p95=25221.32716201304 energy_j=162718.59094649076 J/tok=0.961029258411682 modes={}
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [476182]
+srun: forcing job termination
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-europa: error: *** STEP 314045.124 ON europa CANCELLED AT 2026-12-04T18:21:37 ***
+slurmstepd-uranus: error: *** STEP 314045.125 ON uranus CANCELLED AT 2026-12-04T18:21:37 ***
+srun: error: europa: task 0: Killed
+srun: error: uranus: task 0: Killed
+CanaTune controller: reset http://10.1.0.5:9345 GPU 0: ok
+CanaTune controller: reset http://10.1.0.5:9345 GPU 1: ok
+CanaTune controller: reset http://10.1.0.5:9345 GPU 2: ok
+CanaTune controller: reset http://10.1.0.5:9345 GPU 3: ok
+CanaTune controller: reset http://10.1.0.2:9345 GPU 0: ok
+CanaTune controller: reset http://10.1.0.2:9345 GPU 1: ok
+CanaTune controller: reset http://10.1.0.2:9345 GPU 2: ok
+CanaTune controller: reset http://10.1.0.2:9345 GPU 3: ok
+srun: forcing job termination
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-europa: error: *** STEP 314045.123 ON europa CANCELLED AT 2026-12-04T18:21:39 ***
+slurmstepd-uranus: error: *** STEP 314045.122 ON uranus CANCELLED AT 2026-12-04T18:21:39 ***
+srun: error: europa: task 0: Killed
+srun: error: uranus: task 0: Killed
+bench: {"mode": "baseline", "ready_s": 340.5, "clocks_at_start": [{"agent": "http://10.1.0.2:9345", "index": 0, "sm_mhz": 2040}, {"agent": "http://10.1.0.2:9345", "index": 1, "sm_mhz": 2040}, {"agent": "http://10.1.0.2:9345", "index": 2, "sm_mhz": 2040}, {"agent": "http://10.1.0.2:9345", "index": 3, "sm_mhz": 2040}, {"agent": "http://10.1.0.5:9345", "index": 0, "sm_mhz": 2520}, {"agent": "http://10.1.0.5:9345", "index": 1, "sm_mhz": 2520}, {"agent": "http://10.1.0.5:9345", "index": 2, "sm_mhz": 2520}, {"agent": "http://10.1.0.5:9345", "index": 3, "sm_mhz": 2520}], "locked_clocks": {"prefill_mhz": 1800, "decode_mhz": 1170}, "clocks_after_lock": [{"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 0, "target_mhz": 1800, "sm_mhz": 1800}, {"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 1, "target_mhz": 1800, "sm_mhz": 1800}, {"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 2, "target_mhz": 1800, "sm_mhz": 1800}, {"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 3, "target_mhz": 1800, "sm_mhz": 1800}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 0, "target_mhz": 1170, "sm_mhz": 1170}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 1, "target_mhz": 1170, "sm_mhz": 1170}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 2, "target_mhz": 1170, "sm_mhz": 1170}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 3, "target_mhz": 1170, "sm_mhz": 1170}], "status": "done", "controller_exit": 143}
+RESULT_pkmodel_r2=ok
+--- preflight and clock reset before srr_r2
+[uranus] loaded=595.112.07 disk=595.112.07 nvml=ok
+[europa] loaded=595.112.07 disk=595.112.07 nvml=ok
+[uranus] reset 0 ok
+[uranus] 0, GPU-6755bd3b-01b2-2c3d-ffd4-0bd39bfa5cbf, 210 MHz, 0x0000000000000001
+[uranus] reset 1 ok
+[uranus] 1, GPU-f86d44b5-2a98-9fec-5dfa-846305de5c6e, 210 MHz, 0x0000000000000001
+[uranus] reset 2 ok
+[uranus] 2, GPU-486e3468-ebed-0ab2-d394-075b52e54509, 210 MHz, 0x0000000000000001
+[uranus] reset 3 ok
+[uranus] 3, GPU-cf1b5b7d-8763-6525-9981-6475b78f93ef, 210 MHz, 0x0000000000000001
+[europa] reset 0 ok
+[europa] 0, GPU-8a19ff4e-0a36-da53-e044-0d0a9faa084c, 210 MHz, 0x0000000000000001
+[europa] reset 1 ok
+[europa] 1, GPU-90e440a3-b971-6684-181a-6eceafd2ef8b, 210 MHz, 0x0000000000000001
+[europa] reset 2 ok
+[europa] 2, GPU-73f9ba48-ea35-6a89-25e9-cc69dff09e23, 210 MHz, 0x0000000000000001
+[europa] reset 3 ok
+[europa] 3, GPU-4d8b5d35-0448-00b6-05fd-81cfc632838a, 210 MHz, 0x0000000000000001
+srr_r2 config=baseline clocks=1800/1170
+=== srr_r2 (baseline) start=2026-12-04T18:22:16+01:00 deadline_s=0 proxy_port=18045
