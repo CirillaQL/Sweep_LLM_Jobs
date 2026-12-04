@@ -1038,3 +1038,20 @@ srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
 slurmstepd-europa: error: *** STEP 314045.67 ON europa CANCELLED AT 2026-12-04T10:44:09 ***
 slurmstepd-uranus: error: *** STEP 314045.66 ON uranus CANCELLED AT 2026-12-04T10:44:09 ***
 srun: error: europa: task 0: Killed
+srun: error: uranus: task 0: Killed
+bench: {"mode": "baseline", "ready_s": 315.5, "clocks_at_start": [{"agent": "http://10.1.0.2:9345", "index": 0, "sm_mhz": 2040}, {"agent": "http://10.1.0.2:9345", "index": 1, "sm_mhz": 2040}, {"agent": "http://10.1.0.2:9345", "index": 2, "sm_mhz": 2040}, {"agent": "http://10.1.0.2:9345", "index": 3, "sm_mhz": 2040}, {"agent": "http://10.1.0.5:9345", "index": 0, "sm_mhz": 2520}, {"agent": "http://10.1.0.5:9345", "index": 1, "sm_mhz": 2520}, {"agent": "http://10.1.0.5:9345", "index": 2, "sm_mhz": 2520}, {"agent": "http://10.1.0.5:9345", "index": 3, "sm_mhz": 2520}], "locked_clocks": {"prefill_mhz": 2520, "decode_mhz": 2040}, "clocks_after_lock": [{"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 0, "target_mhz": 2520, "sm_mhz": 2520}, {"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 1, "target_mhz": 2520, "sm_mhz": 2520}, {"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 2, "target_mhz": 2520, "sm_mhz": 2520}, {"role": "prefill", "agent": "http://10.1.0.5:9345", "index": 3, "target_mhz": 2520, "sm_mhz": 2520}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 0, "target_mhz": 2040, "sm_mhz": 2040}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 1, "target_mhz": 2040, "sm_mhz": 2040}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 2, "target_mhz": 2040, "sm_mhz": 2040}, {"role": "decode", "agent": "http://10.1.0.2:9345", "index": 3, "target_mhz": 2040, "sm_mhz": 2040}], "status": "done", "controller_exit": 143}
+RESULT_s2520_2040=ok
+ "source": "this job: fill_r1 (canatune) and b0_r1 (baseline), goodput at 600/100",
+FSTAR=1800/1170 run=s1800_1170 fallback=True fstar_b=1800/1170
+  s0900_1020       900/1020 energy=  1423.9 kJ missed=6 ['sharegpt_r2_2rps', 'burstgpt_r1_1rps', 'burstgpt_r2_2rps', 'burstgpt_r3_4rps', 'burstgpt_r4_6rps', 'burstgpt_r5_8rps']
+  s1080_1170      1080/1170 energy=  1444.9 kJ missed=5 ['sharegpt_r2_2rps', 'burstgpt_r1_1rps', 'burstgpt_r2_2rps', 'burstgpt_r4_6rps', 'burstgpt_r5_8rps']
+  s1260_1020      1260/1020 energy=  1440.2 kJ missed=4 ['sharegpt_r2_2rps', 'burstgpt_r1_1rps', 'burstgpt_r4_6rps', 'burstgpt_r5_8rps']
+  s1440_1170      1440/1170 energy=  1460.8 kJ missed=4 ['sharegpt_r2_2rps', 'burstgpt_r1_1rps', 'burstgpt_r4_6rps', 'burstgpt_r5_8rps']
+  s1800_1170      1800/1170 energy=  1476.5 kJ missed=2 ['burstgpt_r4_6rps', 'burstgpt_r5_8rps']
+  s2520_2040      2520/2040 energy=  1751.0 kJ missed=5 ['sharegpt_r0_0.5rps', 'sharegpt_r2_2rps', 'sharegpt_r3_4rps', 'burstgpt_r2_2rps', 'burstgpt_r4_6rps']
+CAP_L1=16 burstgpt=16(bounded) sharegpt=36(right_censored)
+FSTAR=1800/1170 FRUN=s1800_1170 CAP_L1=16
+wrote /data/users/chjing/vllm_job_work/314045/packl1.yaml: 4 pairs, canary P0/D0
+--- preflight and clock reset before srr_r1
+[uranus] loaded=595.112.07 disk=595.112.07 nvml=ok
+[europa] loaded=595.112.07 disk=595.112.07 nvml=ok
