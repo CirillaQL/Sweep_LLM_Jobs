@@ -1,0 +1,15 @@
+SLO 600/100 attainment by arrival window (n = requests)
+run                     all         pre 0-25       ramp 25-30      burst 30-45      burst 30-80      tail 80-105
+b0_r1        0.9140 (16564)   0.9736 ( 2611)   0.7857 (  784)   0.6488 ( 3163)   0.8868 (10405)   0.9964 ( 2764)
+b0_r2        0.9876 (16564)   0.9881 ( 2611)   0.9936 (  784)   0.9772 ( 3163)   0.9858 (10405)   0.9920 ( 2764)
+int_r1       0.9861 (16564)   0.9920 ( 2611)   0.9962 (  784)   0.9823 ( 3163)   0.9826 (10405)   0.9910 ( 2764)
+int_r2       0.9874 (16564)   0.9958 ( 2611)   0.9872 (  784)   0.9826 ( 3163)   0.9841 (10405)   0.9917 ( 2764)
+int_r3       0.9854 (16564)   0.9962 ( 2611)   0.9847 (  784)   0.9576 ( 3163)   0.9805 (10405)   0.9938 ( 2764)
+
+interrupts (replay s; abort_at_s of a natural one has the watchdog's 2 s resolution; the exact time is the canary_abort event in <run>/events.jsonl)
+  int_r1: interrupt=natural outcome=aborted requested_at_s=1200.1 abort_at_s=1890.1 force_action=None
+    aligned [1590, 2490) s: b0_r1=0.7292(2792) b0_r2=0.9756(2792) int_r1=0.9896(2792) int_r2=0.9842(2792) int_r3=0.9559(2792)
+  int_r2: interrupt=natural outcome=aborted requested_at_s=1218.2 abort_at_s=1902.2 force_action=None
+    aligned [1602, 2502) s: b0_r1=0.7233(2786) b0_r2=0.9756(2786) int_r1=0.9896(2786) int_r2=0.9842(2786) int_r3=0.9559(2786)
+  int_r3: interrupt=natural outcome=aborted requested_at_s=1200.0 abort_at_s=1548.7 force_action=None
+    aligned [1249, 2149) s: b0_r1=0.7844(2403) b0_r2=0.9792(2403) int_r1=0.9908(2403) int_r2=0.9846(2403) int_r3=0.9850(2403)
