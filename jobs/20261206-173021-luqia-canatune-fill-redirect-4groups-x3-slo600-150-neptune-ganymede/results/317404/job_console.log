@@ -119,3 +119,29 @@ bench: burstgpt_r4_6rps: 1080 prompts at 6 req/s
 bench: burstgpt_r4_6rps: exit 0, 300 s of load
 bench: burstgpt_r5_8rps: 1440 prompts at 8 req/s
 bench: burstgpt_r5_8rps: exit 0, 289 s of load
+bench: sharegpt_r0_0.5rps: exit=0 ok=90/90 goodput=1.0 ttft_p95=351.57522303052247 energy_j=110327.24376307678 J/tok=6.558119465201021 modes={}
+bench: sharegpt_r1_1rps: exit=0 ok=180/180 goodput=1.0 ttft_p95=349.05730601167306 energy_j=116900.42731767843 J/tok=3.4861308954665087 modes={}
+bench: sharegpt_r2_2rps: exit=0 ok=360/360 goodput=0.9861111111111112 ttft_p95=364.0766990138218 energy_j=119674.10392003252 J/tok=1.7516701393447383 modes={}
+bench: sharegpt_r3_4rps: exit=0 ok=720/720 goodput=0.9916666666666667 ttft_p95=377.91284697595984 energy_j=123357.29449057292 J/tok=0.8874753197209523 modes={}
+bench: sharegpt_r4_6rps: exit=0 ok=1080/1080 goodput=0.9879629629629629 ttft_p95=402.43237098911777 energy_j=126405.2595557289 J/tok=0.6059260338697069 modes={}
+bench: sharegpt_r5_8rps: exit=0 ok=1439/1440 goodput=0.9375 ttft_p95=859.3358999933116 energy_j=131972.69329780008 J/tok=0.4783577816200114 modes={}
+bench: burstgpt_r0_0.5rps: exit=0 ok=90/90 goodput=1.0 ttft_p95=347.7254790486768 energy_j=130720.09079353712 J/tok=13.008268563393086 modes={}
+bench: burstgpt_r1_1rps: exit=0 ok=180/180 goodput=1.0 ttft_p95=406.47020004689693 energy_j=160374.4599549217 J/tok=5.749837227696892 modes={}
+bench: burstgpt_r2_2rps: exit=0 ok=360/360 goodput=0.9944444444444445 ttft_p95=457.5567489955574 energy_j=184845.1799061146 J/tok=3.702976479548752 modes={}
+bench: burstgpt_r3_4rps: exit=0 ok=717/720 goodput=0.38472222222222224 ttft_p95=4979.52905803686 energy_j=165721.2443315487 J/tok=1.813777737627492 modes={}
+bench: burstgpt_r4_6rps: exit=0 ok=1075/1080 goodput=0.08611111111111111 ttft_p95=9713.841143005993 energy_j=184636.6915320282 J/tok=1.4376333714759537 modes={}
+bench: burstgpt_r5_8rps: exit=0 ok=1428/1440 goodput=0.004861111111111111 ttft_p95=35225.054543989245 energy_j=186462.81618265723 J/tok=1.1082156024050236 modes={}
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [2061615]
+srun: forcing job termination
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-ganymede: error: *** STEP 317404.13 ON ganymede CANCELLED AT 2026-12-07T00:28:31 ***
+slurmstepd-neptune: error: *** STEP 317404.12 ON neptune CANCELLED AT 2026-12-07T00:28:31 ***
+srun: error: ganymede: task 0: Killed
+srun: error: neptune: task 0: Killed
+CanaTune controller: reset http://10.1.0.6:9704 GPU 0: ok
+CanaTune controller: reset http://10.1.0.6:9704 GPU 1: ok
