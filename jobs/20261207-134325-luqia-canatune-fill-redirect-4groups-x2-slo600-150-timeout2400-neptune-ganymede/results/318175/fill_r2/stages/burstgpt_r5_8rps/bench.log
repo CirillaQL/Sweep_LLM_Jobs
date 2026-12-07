@@ -1,0 +1,50 @@
+Namespace(subparser='bench', bench_type='serve', dispatch_function=<function BenchmarkServingSubcommand.cmd at 0x7d1d7a6c48b0>, seed=20261002, num_prompts=1440, dataset_name='custom', no_stream=False, dataset_path='/data/users/chjing/vllm_job_work/318175/burstgpt.jsonl', no_oversample=False, skip_chat_template=True, disable_shuffle=True, custom_output_len=-1, spec_bench_output_len=256, spec_bench_category=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, blazedit_min_distance=0.0, blazedit_max_distance=1.0, random_input_len=1024, random_output_len=128, random_range_ratio=0.0, random_prefix_len=0, random_batch_size=1, no_reranker=False, random_mm_base_items_per_request=1, random_mm_num_mm_items_range_ratio=0.0, random_mm_limit_mm_per_prompt={'image': 255, 'video': 1}, random_mm_bucket_config={(256, 256, 1): 0.5, (720, 1280, 1): 0.5, (720, 1280, 16): 0.0}, hf_subset=None, hf_split=None, hf_name=None, hf_output_len=None, prefix_repetition_prefix_len=256, prefix_repetition_suffix_len=256, prefix_repetition_num_prefixes=10, prefix_repetition_output_len=128, label=None, backend='openai', base_url='http://127.0.0.1:18175', host='127.0.0.1', port=8000, endpoint='/v1/completions', header=None, max_concurrency=None, model='/data/users/chjing/vllm_job_work/255143/huggingface/hub/models--mistralai--Mistral-7B-v0.1/snapshots/27d67f1b5f57dc0953326b2601d68371d40ea8da', input_len=None, output_len=None, tokenizer='/data/users/chjing/vllm_job_work/255143/huggingface/hub/models--mistralai--Mistral-7B-v0.1/snapshots/27d67f1b5f57dc0953326b2601d68371d40ea8da', tokenizer_mode='auto', use_beam_search=False, logprobs=None, request_rate=8.0, burstiness=1.0, trust_remote_code=False, disable_tqdm=True, num_warmups=0, profile=False, save_result=True, save_detailed=True, append_result=False, metadata=None, result_dir='/data/users/chjing/Sweep_LLM_Jobs_broker/jobs/20261207-134325-luqia-canatune-fill-redirect-4groups-x2-slo600-150-timeout2400-neptune-ganymede/results/318175/fill_r2/stages/burstgpt_r5_8rps', result_filename='bench.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90,95,99', goodput=['ttft:600', 'tpot:150'], request_id_prefix='bench-cac2ff65-', top_p=None, top_k=None, min_p=None, temperature=0.0, frequency_penalty=None, presence_penalty=None, repetition_penalty=None, served_model_name=None, lora_modules=None, ramp_up_strategy=None, ramp_up_start_rps=None, ramp_up_end_rps=None, ready_check_timeout_sec=0, extra_body=None)
+Starting initial single prompt test run...
+Skipping endpoint ready check.
+Starting main benchmark run...
+Traffic request rate: 8.0
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: None
+tip: install termplotlib and gnuplot to plot the metrics
+============ Serving Benchmark Result ============
+Successful requests:                     1440      
+Failed requests:                         0         
+Request rate configured (RPS):           8.00      
+Benchmark duration (s):                  294.46    
+Total input tokens:                      902897    
+Total generated tokens:                  169317    
+Request throughput (req/s):              4.89      
+Request goodput (req/s):                 2.82      
+Output token throughput (tok/s):         575.01    
+Peak output token throughput (tok/s):    1096.00   
+Peak concurrent requests:                176.00    
+Total token throughput (tok/s):          3641.30   
+---------------Time to First Token----------------
+Mean TTFT (ms):                          3973.48   
+Median TTFT (ms):                        478.68    
+P50 TTFT (ms):                           478.68    
+P90 TTFT (ms):                           13242.26  
+P95 TTFT (ms):                           20151.35  
+P99 TTFT (ms):                           31123.55  
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          79.53     
+Median TPOT (ms):                        80.62     
+P50 TPOT (ms):                           80.62     
+P90 TPOT (ms):                           86.04     
+P95 TPOT (ms):                           88.77     
+P99 TPOT (ms):                           117.92    
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           78.40     
+Median ITL (ms):                         78.81     
+P50 ITL (ms):                            78.81     
+P90 ITL (ms):                            91.31     
+P95 ITL (ms):                            96.80     
+P99 ITL (ms):                            118.23    
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          13113.93  
+Median E2EL (ms):                        7301.91   
+P50 E2EL (ms):                           7301.91   
+P90 E2EL (ms):                           29186.16  
+P95 E2EL (ms):                           40361.18  
+P99 E2EL (ms):                           125821.15 
+==================================================
