@@ -491,3 +491,24 @@ CanaTune controller: reset http://10.1.0.6:9704 GPU 1: ok
 CanaTune controller: reset http://10.1.0.6:9704 GPU 2: ok
 CanaTune controller: reset http://10.1.0.6:9704 GPU 3: ok
 CanaTune controller: reset http://10.1.0.3:9704 GPU 0: ok
+CanaTune controller: reset http://10.1.0.3:9704 GPU 1: ok
+CanaTune controller: reset http://10.1.0.3:9704 GPU 2: ok
+CanaTune controller: reset http://10.1.0.3:9704 GPU 3: ok
+srun: forcing job termination
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-ganymede: error: *** STEP 317404.43 ON ganymede CANCELLED AT 2026-12-07T01:50:39 ***
+slurmstepd-neptune: error: *** STEP 317404.42 ON neptune CANCELLED AT 2026-12-07T01:50:39 ***
+srun: error: ganymede: task 0: Killed
+srun: error: neptune: task 0: Killed
+smoke2: service stopped early (1)
+bench: {"mode": "cantune", "status": "stopped_early", "controller_exit": 1}
+RESULT_fill_r2b=failed stage=service_stopped_early
+fill_r2b clock_errors=0
+fill_r2b redirect=0
+fill_r2b p_slot_update=0
+fill_r2b kv_gate_update=0
+fill_r2b admission_calibration=0
+fill_r2b kv_overflow_or_drop=0
+--- preflight and clock reset before fill_r3
