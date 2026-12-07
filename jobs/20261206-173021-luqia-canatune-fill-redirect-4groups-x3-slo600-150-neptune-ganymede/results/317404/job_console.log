@@ -617,3 +617,32 @@ bench: burstgpt_r4_6rps: 1080 prompts at 6 req/s
 bench: burstgpt_r4_6rps: exit 0, 299 s of load
 bench: burstgpt_r5_8rps: 1440 prompts at 8 req/s
 bench: burstgpt_r5_8rps: exit 0, 278 s of load
+bench: sharegpt_r0_0.5rps: exit=0 ok=90/90 goodput=1.0 ttft_p95=400.71944100782275 energy_j=73710.47157069968 J/tok=4.3512675071251286 modes={'energy': 181}
+bench: sharegpt_r1_1rps: exit=0 ok=180/180 goodput=1.0 ttft_p95=406.63445100653917 energy_j=75840.10570224284 J/tok=2.2616558525107457 modes={'energy': 180}
+bench: sharegpt_r2_2rps: exit=0 ok=360/360 goodput=0.9944444444444445 ttft_p95=468.0150479543954 energy_j=82281.03196580602 J/tok=1.2043476575791279 modes={'energy': 165, 'confirming': 1, 'expanding': 16}
+bench: sharegpt_r3_4rps: exit=0 ok=720/720 goodput=0.9888888888888889 ttft_p95=520.5378200043924 energy_j=91457.76351498699 J/tok=0.6586613530397899 modes={'energy': 146, 'confirming': 1, 'expanding': 33}
+bench: sharegpt_r4_6rps: exit=0 ok=1080/1080 goodput=0.9648148148148148 ttft_p95=560.886571998708 energy_j=111545.07317084694 J/tok=0.5339205194926547 modes={'energy': 11, 'confirming': 30, 'expanding': 69, 'full_effort': 67}
+bench: sharegpt_r5_8rps: exit=0 ok=1440/1440 goodput=0.9548611111111112 ttft_p95=583.6375990184024 energy_j=129033.55667979142 J/tok=0.46760776345849675 modes={'confirming': 1, 'expanding': 5, 'full_effort': 171}
+bench: burstgpt_r0_0.5rps: exit=0 ok=90/90 goodput=1.0 ttft_p95=399.6451720013283 energy_j=99567.25928616618 J/tok=9.90817586686896 modes={'energy': 124, 'warning': 118}
+bench: burstgpt_r1_1rps: exit=0 ok=179/180 goodput=0.9833333333333333 ttft_p95=472.90906799025834 energy_j=123909.4223738985 J/tok=4.5171310697349165 modes={'energy': 109, 'warning': 86, 'confirming': 1, 'expanding': 83}
+bench: burstgpt_r2_2rps: exit=0 ok=360/360 goodput=0.9722222222222222 ttft_p95=552.7845009928569 energy_j=146803.09885006904 J/tok=2.9408850284480357 modes={'energy': 123, 'warning': 42, 'confirming': 58, 'expanding': 85}
+bench: burstgpt_r3_4rps: exit=0 ok=720/720 goodput=0.9569444444444445 ttft_p95=578.3348720287904 energy_j=145741.03949704935 J/tok=1.5907294283614681 modes={'energy': 80, 'warning': 14, 'confirming': 3, 'expanding': 75, 'full_effort': 72}
+bench: burstgpt_r4_6rps: exit=0 ok=1080/1080 goodput=0.950925925925926 ttft_p95=596.9032350112684 energy_j=175040.58798613073 J/tok=1.345255331633305 modes={'energy': 89, 'warning': 10, 'confirming': 1, 'expanding': 8, 'full_effort': 163}
+bench: burstgpt_r5_8rps: exit=0 ok=1440/1440 goodput=0.6458333333333334 ttft_p95=28295.346492959652 energy_j=178367.96990199186 J/tok=1.0534557658238208 modes={'confirming': 1, 'expanding': 15, 'full_effort': 212, 'energy': 22}
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [2112405]
+srun: forcing job termination
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-ganymede: error: *** STEP 317404.53 ON ganymede CANCELLED AT 2026-12-07T03:59:02 ***
+slurmstepd-neptune: error: *** STEP 317404.52 ON neptune CANCELLED AT 2026-12-07T03:59:02 ***
+srun: error: ganymede: task 0: Killed
+srun: error: neptune: task 0: Killed
+CanaTune controller: reset http://10.1.0.6:9704 GPU 0: ok
+CanaTune controller: reset http://10.1.0.6:9704 GPU 1: ok
+CanaTune controller: reset http://10.1.0.6:9704 GPU 2: ok
+CanaTune controller: reset http://10.1.0.6:9704 GPU 3: ok
+CanaTune controller: reset http://10.1.0.3:9704 GPU 0: ok
