@@ -434,3 +434,40 @@ bench: burstgpt_r3_4rps: exit=0 ok=720/720 goodput=0.9541666666666667 ttft_p95=5
 bench: burstgpt_r4_6rps: exit=0 ok=1080/1080 goodput=0.9453703703703704 ttft_p95=622.8308539721183 energy_j=175140.1876411476 J/tok=1.3460207939096938 modes={'energy': 84, 'warning': 2, 'confirming': 9, 'full_effort': 171}
 bench: burstgpt_r5_8rps: exit=0 ok=1440/1440 goodput=0.5763888888888888 ttft_p95=20141.123059031088 energy_j=185401.94760705568 J/tok=1.0949990113636296 modes={'energy': 47, 'warning': 2, 'confirming': 13, 'full_effort': 204}
 INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [2637055]
+srun: forcing job termination
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-ganymede: error: *** STEP 318175.29 ON ganymede CANCELLED AT 2026-12-07T23:41:47 ***
+slurmstepd-neptune: error: *** STEP 318175.28 ON neptune CANCELLED AT 2026-12-07T23:41:47 ***
+srun: error: ganymede: task 0: Killed
+srun: error: neptune: task 0: Killed
+CanaTune controller: reset http://10.1.0.6:9475 GPU 0: ok
+CanaTune controller: reset http://10.1.0.6:9475 GPU 1: ok
+CanaTune controller: reset http://10.1.0.6:9475 GPU 2: ok
+CanaTune controller: reset http://10.1.0.6:9475 GPU 3: ok
+CanaTune controller: reset http://10.1.0.3:9475 GPU 0: ok
+CanaTune controller: reset http://10.1.0.3:9475 GPU 1: ok
+CanaTune controller: reset http://10.1.0.3:9475 GPU 2: ok
+CanaTune controller: reset http://10.1.0.3:9475 GPU 3: ok
+srun: forcing job termination
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-ganymede: error: *** STEP 318175.27 ON ganymede CANCELLED AT 2026-12-07T23:41:50 ***
+slurmstepd-neptune: error: *** STEP 318175.26 ON neptune CANCELLED AT 2026-12-07T23:41:50 ***
+srun: error: ganymede: task 0: Killed
+srun: error: neptune: task 0: Killed
+bench: {"mode": "cantune", "ready_s": 325.4, "published_s": 3609.1, "reached_h": true, "status": "done", "controller_exit": 143}
+RESULT_fill_r2=ok
+fill_r2 clock_errors=0
+fill_r2 redirect=10
+fill_r2 p_slot_update=0
+fill_r2 kv_gate_update=0
+fill_r2 admission_calibration=1
+fill_r2 kv_overflow_or_drop=1039
+RESULT= baseline_r1:0 fill_r1:0 fill_r2:0
+--- teardown 2026-12-07T23:41:51+01:00
