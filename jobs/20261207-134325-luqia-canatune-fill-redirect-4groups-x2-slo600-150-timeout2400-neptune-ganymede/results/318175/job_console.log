@@ -267,3 +267,52 @@ bench: burstgpt_r4_6rps: 1080 prompts at 6 req/s
 bench: burstgpt_r4_6rps: exit 0, 296 s of load
 bench: burstgpt_r5_8rps: 1440 prompts at 8 req/s
 bench: burstgpt_r5_8rps: exit 0, 281 s of load
+bench: sharegpt_r0_0.5rps: exit=0 ok=90/90 goodput=1.0 ttft_p95=367.52572702243924 energy_j=74297.64084575273 J/tok=4.385929211673715 modes={'energy': 181}
+bench: sharegpt_r1_1rps: exit=0 ok=180/180 goodput=1.0 ttft_p95=383.39148001978174 energy_j=78089.95011538695 J/tok=2.3287492951834596 modes={'energy': 180}
+bench: sharegpt_r2_2rps: exit=0 ok=360/360 goodput=0.9972222222222222 ttft_p95=411.42756398767233 energy_j=85121.17230231284 J/tok=1.2459187983359608 modes={'energy': 179}
+bench: sharegpt_r3_4rps: exit=0 ok=719/720 goodput=0.9902777777777778 ttft_p95=430.3497920045629 energy_j=96382.45204725838 J/tok=0.6946883571467788 modes={'energy': 151, 'confirming': 27}
+bench: sharegpt_r4_6rps: exit=0 ok=1080/1080 goodput=0.975925925925926 ttft_p95=459.5753559842706 energy_j=104237.56397109413 J/tok=0.49966236516419704 modes={'energy': 61, 'confirming': 105, 'expanding': 12}
+bench: sharegpt_r5_8rps: exit=0 ok=1440/1440 goodput=0.9631944444444445 ttft_p95=525.4115949501283 energy_j=123186.93284303283 J/tok=0.4464507849706726 modes={'energy': 17, 'warning': 14, 'confirming': 24, 'full_effort': 122}
+bench: burstgpt_r0_0.5rps: exit=0 ok=90/90 goodput=0.9888888888888889 ttft_p95=400.10425000218675 energy_j=101095.74134923173 J/tok=10.060278768955293 modes={'energy': 104, 'warning': 109, 'expanding': 28}
+bench: burstgpt_r1_1rps: exit=0 ok=180/180 goodput=0.9944444444444445 ttft_p95=451.0161660145968 energy_j=123477.84198913576 J/tok=4.4269984938023725 modes={'energy': 131, 'warning': 93, 'confirming': 1, 'expanding': 55}
+bench: burstgpt_r2_2rps: exit=0 ok=360/360 goodput=0.9805555555555555 ttft_p95=529.460884979926 energy_j=146050.85553782847 J/tok=2.925815448091439 modes={'energy': 124, 'warning': 53, 'confirming': 74, 'expanding': 59}
+bench: burstgpt_r3_4rps: exit=0 ok=720/720 goodput=0.9597222222222223 ttft_p95=569.4141809944995 energy_j=147790.72381825827 J/tok=1.6131012543059657 modes={'energy': 72, 'warning': 28, 'confirming': 10, 'expanding': 39, 'full_effort': 90}
+bench: burstgpt_r4_6rps: exit=0 ok=1080/1080 goodput=0.9203703703703704 ttft_p95=671.6444509802386 energy_j=172240.7973070545 J/tok=1.323737845992872 modes={'energy': 71, 'warning': 2, 'confirming': 41, 'full_effort': 153}
+bench: burstgpt_r5_8rps: exit=0 ok=1440/1440 goodput=0.6111111111111112 ttft_p95=20316.128375008702 energy_j=180099.23131612013 J/tok=1.0636807368198122 modes={'energy': 36, 'warning': 2, 'confirming': 13, 'full_effort': 202}
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [2599937]
+srun: forcing job termination
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-ganymede: error: *** STEP 318175.21 ON ganymede CANCELLED AT 2026-12-07T21:42:05 ***
+slurmstepd-neptune: error: *** STEP 318175.20 ON neptune CANCELLED AT 2026-12-07T21:42:05 ***
+srun: error: ganymede: task 0: Killed
+srun: error: neptune: task 0: Killed
+CanaTune controller: reset http://10.1.0.6:9475 GPU 0: ok
+CanaTune controller: reset http://10.1.0.6:9475 GPU 1: ok
+CanaTune controller: reset http://10.1.0.6:9475 GPU 2: ok
+CanaTune controller: reset http://10.1.0.6:9475 GPU 3: ok
+CanaTune controller: reset http://10.1.0.3:9475 GPU 0: ok
+CanaTune controller: reset http://10.1.0.3:9475 GPU 1: ok
+CanaTune controller: reset http://10.1.0.3:9475 GPU 2: ok
+CanaTune controller: reset http://10.1.0.3:9475 GPU 3: ok
+srun: forcing job termination
+srun: forcing job termination
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-ganymede: error: *** STEP 318175.19 ON ganymede CANCELLED AT 2026-12-07T21:42:07 ***
+slurmstepd-neptune: error: *** STEP 318175.18 ON neptune CANCELLED AT 2026-12-07T21:42:07 ***
+srun: error: ganymede: task 0: Killed
+srun: error: neptune: task 0: Killed
+bench: {"mode": "cantune", "ready_s": 345.5, "published_s": 3594.7, "reached_h": true, "status": "done", "controller_exit": 143}
+RESULT_fill_r1=ok
+fill_r1 clock_errors=0
+fill_r1 redirect=13
+fill_r1 p_slot_update=0
+fill_r1 kv_gate_update=0
+fill_r1 admission_calibration=1
+fill_r1 kv_overflow_or_drop=1057
+--- preflight and clock reset before fill_r2
